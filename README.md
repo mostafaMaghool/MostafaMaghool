@@ -188,3 +188,9 @@ Available for strategic software architecture, bespoke web development, and digi
 </p>
 
 </details>
+
+[[https://img.shields.io/npm/v/@bidiflow/core?label=%40bidiflow%2Fcore]](https://www.npmjs.com/package/@bidiflow/core)
+[[https://img.shields.io/npm/v/@bidiflow/react?label=%40bidiflow%2Freact]](https://www.npmjs.com/package/@bidiflow/react)
+[[https://github.com/mostafaMaghool/bidiflow/actions/workflows/ci.yml/badge.svg]](https://github.com/mostafaMaghool/bidiflow/actions/workflows/ci.yml)
+[[https://img.shields.io/badge/license-MIT-blue.svg]](./LICENSE)
+
